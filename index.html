@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidade – FinCalc</title>
+<meta name="description" content="Política de Privacidade do aplicativo FinCalc (net.startdev.fincalc).">
+<style>
+:root{
+  --brand:#16A6DF;
+  --ink:#0f172a;
+  --muted:#475569;
+  --bg:#ffffff;
+  --card:#ffffff;
+  --ring:rgba(2,6,23,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--brand);text-decoration:none} a:hover{text-decoration:underline}
+.container{max-width:980px;margin:0 auto;padding:24px 20px 56px}
+.header{position:relative;overflow:hidden;border-radius:20px;background:var(--brand);color:#fff;
+  padding:28px 24px 20px;box-shadow:0 10px 30px var(--ring)}
+.badge{display:inline-flex;align-items:center;gap:10px}
+.logo{width:40px;height:40px;border-radius:10px;background:#0ea5c9;display:inline-flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(0,0,0,.18);font-weight:800;color:#fff}
+.title{margin:8px 0 2px;font-size:24px;line-height:1.2;font-weight:800;color:#fff}
+.subtitle{margin:0;color:rgba(255,255,255,.95)}
+.card{margin-top:-14px;background:var(--card);border-radius:16px;padding:20px;box-shadow:0 12px 40px var(--ring)}
+.small{font-size:.925rem;color:var(--muted)}
+hr.sep{border:0;border-top:1px solid #e2e8f0;margin:20px 0}
+h2{margin:28px 0 10px;font-size:1.25rem}
+ul,ol{padding-left:18px}
+.code{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+ background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:2px 6px}
+.toc{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 4px}
+.toc a{background:#f1f5f9;border:1px solid #e2e8f0;padding:6px 10px;border-radius:999px;color:#0f172a}
+.footer{margin-top:28px;color:var(--muted);font-size:.9rem}
+.mark{background:linear-gradient(transparent 65%, rgba(22,166,223,.25) 0)}
+@media (min-width:900px){
+  .grid{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+  .aside{position:sticky;top:12px;height:max-content;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="badge">
+      <div class="logo">₣</div>
+      <div>
+        <div class="title">FinCalc — Política de Privacidade</div>
+        <div class="subtitle small">Pacote <span class="code">net.startdev.fincalc</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="card">
+    <p class="small">Última atualização: <span id="last-updated"></span></p>
+
+    <nav class="toc small">
+      <a href="#sobre">Sobre</a>
+      <a href="#dados">Dados coletados</a>
+      <a href="#uso">Como usamos</a>
+      <a href="#comp">Compartilhamento</a>
+      <a href="#transf">Transferências</a>
+      <a href="#seg">Segurança</a>
+      <a href="#retencao">Retenção</a>
+      <a href="#menores">Crianças</a>
+      <a href="#direitos">Seus direitos</a>
+      <a href="#cookies">Cookies</a>
+      <a href="#permissoes">Permissões</a>
+      <a href="#alteracoes">Alterações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <hr class="sep"/>
+
+    <div class="grid">
+      <section>
+        <h2 id="sobre">1. Sobre esta Política</h2>
+        <p>Esta Política explica como o <strong>FinCalc</strong> coleta, usa e protege dados pessoais em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018)</strong>.</p>
+
+        <h2 id="dados">2. Dados que coletamos</h2>
+        <p><span class="mark">Conta (Firebase Authentication)</span> — e-mail e senha para autenticação, além de identificadores técnicos necessários para manter a sessão.</p>
+        <p><span class="mark">Dados inseridos no app (Firestore)</span> —
+          <em>CDBs</em>: valor investido, % do CDI, CDI anual, prazo, rendimento aproximado e metadados (data/hora de criação);
+          <em>Gastos de cartão (mensais)</em>: valor, observação opcional, mês/ano e metadados. Todos os registros ficam vinculados ao seu UID.
+        </p>
+        <p><span class="mark">Dados técnicos</span> — informações mínimas de dispositivo/rede necessárias ao funcionamento e segurança (ex.: IP em logs do provedor).</p>
+        <p><strong>Não coletamos</strong> nome completo obrigatório, endereço, fotos, contatos, localização em tempo real, dados bancários/cartão ou biometria.</p>
+
+        <h2 id="uso">3. Como usamos os dados (finalidades e bases legais)</h2>
+        <ul>
+          <li><strong>Autenticar e manter sua conta</strong> — execução do contrato (art. 7º, V LGPD).</li>
+          <li><strong>Salvar e sincronizar lançamentos</strong> — execução do contrato.</li>
+          <li><strong>Exibir cálculos e relatórios</strong> — execução do contrato.</li>
+          <li><strong>Segurança e prevenção a fraudes</strong> — legítimo interesse (art. 7º, IX).</li>
+          <li><strong>Cumprimento de obrigações legais</strong> — (art. 7º, II), quando aplicável.</li>
+        </ul>
+        <p>O app consulta séries públicas do <strong>Banco Central do Brasil (SGS)</strong> para CDI. <strong>Nenhum dado pessoal</strong> é enviado ao BCB nessas consultas.</p>
+
+        <h2 id="comp">4. Compartilhamento e operadores</h2>
+        <p>Não vendemos seus dados. Utilizamos provedores como <strong>Google/Firebase</strong> (autenticação, banco de dados e hospedagem) como <em>operadores</em> que tratam dados em nosso nome. Poderemos compartilhar dados se exigido por lei/ordem judicial.</p>
+
+        <h2 id="transf">5. Transferências internacionais</h2>
+        <p>O Google/Firebase pode processar dados em centros fora do Brasil (ex.: EUA). Adotamos medidas contratuais e de segurança oferecidas pelo provedor para proteger seus dados.</p>
+
+        <h2 id="seg">6. Segurança</h2>
+        <ul>
+          <li>Tráfego protegido por <strong>TLS/HTTPS</strong>.</li>
+          <li>Regras de segurança do <strong>Firestore</strong> garantem que cada usuário acesse apenas os próprios dados (por UID).</li>
+          <li>Senhas são gerenciadas pelo <strong>Firebase Auth</strong> com boas práticas.</li>
+        </ul>
+
+        <h2 id="retencao">7. Retenção e exclusão</h2>
+        <p>Mantemos dados enquanto a conta estiver ativa ou conforme necessário para as finalidades acima. Você pode solicitar a exclusão da conta e dos dados (ver item 9). Logs técnicos podem ser retidos por período limitado para segurança/diagnóstico.</p>
+
+        <h2 id="menores">8. Crianças e adolescentes</h2>
+        <p>O app não é direcionado a menores de 13 anos. Se tomarmos ciência de tratamento indevido, removeremos os dados.</p>
+
+        <h2 id="direitos">9. Seus direitos (titular – LGPD)</h2>
+        <p>Você pode exercer: confirmação de tratamento e acesso; correção; portabilidade (quando aplicável); eliminação de dados tratados com consentimento (quando aplicável); informações sobre compartilhamentos; e revogação de consentimento (quando aplicável).</p>
+        <p><strong>Como exercer:</strong> envie solicitação para o e-mail abaixo a partir do e-mail cadastrado no app.</p>
+
+        <h2 id="cookies">10. Cookies e tecnologias similares</h2>
+        <p>O FinCalc não utiliza cookies de terceiros para fins publicitários. Tecnologias do Firebase podem empregar armazenamento local/token de sessão apenas para autenticação e funcionamento.</p>
+
+        <h2 id="permissoes">11. Permissões do aplicativo</h2>
+        <p><strong>Internet</strong> — necessária para login, sincronização no Firestore e consulta às séries públicas (CDI).</p>
+
+        <h2 id="alteracoes">12. Alterações nesta Política</h2>
+        <p>Podemos atualizar esta Política. Publicaremos a versão vigente nesta página com a data de “Última atualização”.</p>
+
+        <h2 id="contato">13. Contato do Controlador/DPO</h2>
+        <p>
+          <strong>Responsável/Controlador:</strong> <span class="mark">Bruno de Líbero Hauck Ferreira - Hauck Tech</span><br>
+          <strong>E-mail:</strong> <a href="mailto:[seu-email]">brunohaucknewsletter</a><br>
+          <strong>Endereço:</strong> <span class="mark">Rua Um</span>
+        </p>
+      </section>
+
+      <aside class="aside small">
+        <strong>Resumo rápido</strong>
+        <ul>
+          <li>Login por e-mail/senha (Firebase Auth)</li>
+          <li>Seus dados (CDBs e Gastos) ficam associados ao seu UID</li>
+          <li>Sem venda de dados; uso só para funcionamento do app</li>
+          <li>HTTPS + regras de segurança no Firestore</li>
+          <li>Você pode pedir exclusão dos dados e da conta</li>
+        </ul>
+      </aside>
+    </div>
+
+    <hr class="sep"/>
+    <div class="footer">
+      © <span id="year"></span> FinCalc. Todos os direitos reservados.
+    </div>
+  </main>
+</div>
+<script>
+  // Preenche a data de atualização na renderização
+  const d = new Date("2025-10-18");
+  const fmt = d.toLocaleDateString('pt-BR', { year:'numeric', month:'long', day:'2-digit' });
+  document.getElementById('last-updated').textContent = fmt;
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
